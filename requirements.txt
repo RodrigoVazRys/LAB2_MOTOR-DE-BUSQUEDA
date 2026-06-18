@@ -1,0 +1,17 @@
+pandas>=2.0.0
+nltk>=3.8.1
+spacy>=3.7.0
+scikit-learn>=1.4.0
+jupyterlab>=4.0.0
+
+# ── Modelo español de spaCy ───────────────────────────────────────────────────
+# Ejecutar DESPUÉS de 'pip install -r requirements.txt', con el venv activo:
+#
+#   python -m spacy download es_core_news_sm
+#
+# Alternativa (instalación directa desde wheel):
+#   pip install https://github.com/explosion/spacy-models/releases/download/es_core_news_sm-3.7.0/es_core_news_sm-3.7.0-py3-none-any.whl
+#
+# Nota: scikit-learn se incluye ÚNICAMENTE para la celda 5 (opcional) de verificación.
+# El núcleo del Lab 2 (TF, IDF, TF-IDF, coseno) está implementado desde cero
+# usando solo Python estándar y la librería math, según las reglas del profesor.
